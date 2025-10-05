@@ -1,4 +1,4 @@
-#Notice
+# Notice
 
 this is meant for if you want to use this wiki as foundation for your own
 
