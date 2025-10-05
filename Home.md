@@ -1,1 +1,1 @@
-Welcome to the Minecraft-Tools-Wiki wiki!
+Welcome to the Minecraft-Tools-Wiki 
