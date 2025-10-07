@@ -44,8 +44,6 @@ Understanding a project's technology stack and file structure is essential for a
 
 The project's codebase is composed entirely of client-side web technologies, reflecting its dynamic but self-contained architecture.
 
-**Technology Stack** | Language | Codebase Percentage | | :--- | :--- | | JavaScript | 74.5% | | HTML | 25.5% |
-
 #### **3.2. Repository File Structure Analysis**
 
 The repository's file structure provides clear insight into its organization and functionality. Key files and directories include:
