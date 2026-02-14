@@ -2,7 +2,7 @@
 
 The Minecraft-Tools-Wiki project is a community-focused resource designed to centralize and provide access to a curated list of third-party tools related to Minecraft. This document serves as a comprehensive overview of the project's core objectives, technical foundation, and contribution model, providing essential information for potential contributors and for archival purposes.
 
-\--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
 
 #### **1.1. Core Mission**
 
@@ -22,7 +22,7 @@ The practical implication for end-users is that the wiki serves as a reference g
 
 This functional purpose is governed by the project's open-source license.
 
-\--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
 
 ### **2.0 Governance and Licensing**
 
