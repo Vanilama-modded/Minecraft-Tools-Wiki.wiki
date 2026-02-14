@@ -34,7 +34,7 @@ The Minecraft-Tools-Wiki project is distributed under the terms of the **MIT Lic
 
 This legal framework underpins the project's technical architecture.
 
-\--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
 
 ### **3.0 Technical Architecture**
 
@@ -56,7 +56,7 @@ The repository's file structure provides clear insight into its organization and
 
 These technical components are brought to life through the community and contribution processes that sustain the project.
 
-\--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
 
 ### **4.0 Contribution and Project Status**
 
