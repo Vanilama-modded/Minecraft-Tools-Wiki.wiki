@@ -6,7 +6,7 @@ This is meant for if you want to use this wiki as foundation for your own
 
 ## 1. How to add a new tool
 
-### Method 1: Edit the tools.json file (Recommended)
+### Edit the tools.json file
 Simply edit the `tools.json` file and add your new tool in the following format:
 
 ```json
