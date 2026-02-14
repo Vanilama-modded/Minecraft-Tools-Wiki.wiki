@@ -1,3 +1,0 @@
-# **Project Overview: Minecraft-Tools-Wiki**
-
-The Minecraft-Tools-Wiki project is a community-focused resource designed to centralize and provide access to a curated list of third-party tools related to Minecraft. This document serves as a comprehensive overview of the project's core objectives, technical foundation, and contribution model, providing essential information for potential contributors and for archival purposes.
